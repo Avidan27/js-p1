@@ -1,0 +1,27 @@
+h1 {
+  text-align: center;
+  color: rgb(241, 241, 241); /* Ensuring it remains solid black */
+}
+body {
+    background-color: rgb(10, 63, 23); /* You can also use 'lightgrey', '#333', or 'rgb(50, 50, 50)' */
+    margin: 0;             /* Removes default browser spacing */
+}
+h3 {
+  color: rgb(241, 241, 241); /* Ensuring it remains solid black */
+}
+a {
+    color: rgb(204, 34, 4);            /* Makes the link green */
+    text-decoration: none;   /* Optional: removes the underline */
+    font-weight: bold;       /* Optional: makes them stand out */
+}
+
+/* This keeps the link green even after it has been visited */
+a:visited {
+    color: rgba(255, 253, 251, 0.911);
+}
+
+/* This makes the link a lighter green when you hover over it */
+a:hover {
+    color: rgb(150, 156, 150);
+    text-decoration: underline; /* Adds the underline back on hover */
+}
